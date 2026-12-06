@@ -24,6 +24,11 @@ export const serviceAreaSegments: ServiceAreaSegment[] = [
         summary: "Lawn care, hardscaping, and landscaping for Alki homes and properties near Alki Beach and Alki Point.",
       },
       {
+        name: "Delridge",
+        slug: "delridge",
+        summary: "Lawn care, hardscaping, and landscaping for Delridge homes near Delridge Playfield and Delridge Community Center.",
+      },
+      {
         name: "Ballard",
         slug: "ballard",
         summary: "Landscape design and maintenance support for Ballard properties.",
