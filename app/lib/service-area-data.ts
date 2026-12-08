@@ -29,6 +29,11 @@ export const serviceAreaSegments: ServiceAreaSegment[] = [
         summary: "Lawn care, hardscaping, and landscaping for Delridge homes near Delridge Playfield and Delridge Community Center.",
       },
       {
+        name: "Fauntleroy",
+        slug: "fauntleroy",
+        summary: "Lawn care, hardscaping, and landscaping for Fauntleroy homes near Lincoln Park and Fauntleroy Park.",
+      },
+      {
         name: "Ballard",
         slug: "ballard",
         summary: "Landscape design and maintenance support for Ballard properties.",
