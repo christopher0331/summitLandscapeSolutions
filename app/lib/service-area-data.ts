@@ -89,6 +89,11 @@ export const serviceAreaSegments: ServiceAreaSegment[] = [
         summary: "Seasonal cleanup, lawn care, and planting services in Rainier Valley.",
       },
       {
+        name: "Rainier Beach",
+        slug: "rainier-beach",
+        summary: "Lawn care, hardscaping, and landscaping for Rainier Beach homes near Rainier Beach Playfield and Be'er Sheva Park.",
+      },
+      {
         name: "South Park",
         slug: "south-park",
         summary: "Landscaping, lawn care, and hardscaping in South Park.",
