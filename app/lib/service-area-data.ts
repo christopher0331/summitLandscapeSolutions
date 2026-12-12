@@ -34,6 +34,11 @@ export const serviceAreaSegments: ServiceAreaSegment[] = [
         summary: "Lawn care, hardscaping, and landscaping for Fauntleroy homes near Lincoln Park and Fauntleroy Park.",
       },
       {
+        name: "Admiral",
+        slug: "admiral",
+        summary: "Lawn care, hardscaping, and landscaping for Admiral District homes near Hiawatha Playfield and Hiawatha Community Center.",
+      },
+      {
         name: "Ballard",
         slug: "ballard",
         summary: "Landscape design and maintenance support for Ballard properties.",
