@@ -39,6 +39,11 @@ export const serviceAreaSegments: ServiceAreaSegment[] = [
         summary: "Landscape design and maintenance support for Ballard properties.",
       },
       {
+        name: "Loyal Heights",
+        slug: "loyal-heights",
+        summary: "Lawn care, hardscaping, and landscaping for Loyal Heights homes near Loyal Heights Playfield and Loyal Heights Community Center.",
+      },
+      {
         name: "Capitol Hill",
         slug: "capitol-hill",
         summary: "Detail-focused outdoor services for homes and multifamily lots.",
