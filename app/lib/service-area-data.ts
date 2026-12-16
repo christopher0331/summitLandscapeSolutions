@@ -49,6 +49,11 @@ export const serviceAreaSegments: ServiceAreaSegment[] = [
         summary: "Lawn care, hardscaping, and landscaping for Loyal Heights homes near Loyal Heights Playfield and Loyal Heights Community Center.",
       },
       {
+        name: "Sunset Hill",
+        slug: "sunset-hill",
+        summary: "Lawn care, hardscaping, and landscaping for Sunset Hill homes near Sunset Hill Park and Loyal Heights Playfield.",
+      },
+      {
         name: "Capitol Hill",
         slug: "capitol-hill",
         summary: "Detail-focused outdoor services for homes and multifamily lots.",
