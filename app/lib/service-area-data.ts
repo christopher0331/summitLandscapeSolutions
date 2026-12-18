@@ -54,6 +54,11 @@ export const serviceAreaSegments: ServiceAreaSegment[] = [
         summary: "Lawn care, hardscaping, and landscaping for Sunset Hill homes near Sunset Hill Park and Loyal Heights Playfield.",
       },
       {
+        name: "Old Ballard",
+        slug: "old-ballard",
+        summary: "Lawn care, hardscaping, and landscaping for Old Ballard homes near Ballard Commons Park and Ballard Playground.",
+      },
+      {
         name: "Capitol Hill",
         slug: "capitol-hill",
         summary: "Detail-focused outdoor services for homes and multifamily lots.",
