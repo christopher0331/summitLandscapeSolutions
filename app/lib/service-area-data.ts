@@ -59,6 +59,11 @@ export const serviceAreaSegments: ServiceAreaSegment[] = [
         summary: "Lawn care, hardscaping, and landscaping for Old Ballard homes near Ballard Commons Park and Ballard Playground.",
       },
       {
+        name: "Othello",
+        slug: "othello",
+        summary: "Lawn care, hardscaping, and landscaping for Othello homes near Othello Playground and Othello Station.",
+      },
+      {
         name: "Capitol Hill",
         slug: "capitol-hill",
         summary: "Detail-focused outdoor services for homes and multifamily lots.",
