@@ -74,6 +74,11 @@ export const serviceAreaSegments: ServiceAreaSegment[] = [
         summary: "Planting, lawn care, and hardscape updates near Green Lake.",
       },
       {
+        name: "Whittier Heights",
+        slug: "whittier-heights",
+        summary: "Lawn care, hardscaping, and landscaping for Whittier Heights homes in northwest Seattle.",
+      },
+      {
         name: "Magnolia",
         slug: "magnolia",
         summary: "Seattle climate-friendly landscape care and installation in Magnolia.",
