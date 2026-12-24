@@ -119,6 +119,11 @@ export const serviceAreaSegments: ServiceAreaSegment[] = [
         summary: "Lawn care, hardscaping, and landscaping for Rainier Beach homes near Rainier Beach Playfield and Be'er Sheva Park.",
       },
       {
+        name: "Hillman City",
+        slug: "hillman-city",
+        summary: "Lawn care, hardscaping, and landscaping for Hillman City homes in Rainier Valley.",
+      },
+      {
         name: "South Park",
         slug: "south-park",
         summary: "Landscaping, lawn care, and hardscaping in South Park.",
