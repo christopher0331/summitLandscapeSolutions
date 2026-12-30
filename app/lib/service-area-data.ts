@@ -79,6 +79,11 @@ export const serviceAreaSegments: ServiceAreaSegment[] = [
         summary: "Lawn care, hardscaping, and landscaping for Whittier Heights homes in northwest Seattle.",
       },
       {
+        name: "Phinney Ridge",
+        slug: "phinney-ridge",
+        summary: "Lawn care, hardscaping, and landscaping for Phinney Ridge homes in north Seattle.",
+      },
+      {
         name: "Magnolia",
         slug: "magnolia",
         summary: "Seattle climate-friendly landscape care and installation in Magnolia.",
